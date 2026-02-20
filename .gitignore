@@ -25,9 +25,14 @@ helpsearch*/
 slprj/
 sccprj/
 codegen/
+work/
 
 # Cache files
 *.slxc
 
 # Cloud based storage dotfile
 .MATLABDriveTag
+
+#temp Logs
+*compare_reports*
+*profile_results*
